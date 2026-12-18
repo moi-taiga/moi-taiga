@@ -1,10 +1,10 @@
 # Hi, I'm Moi 👋
 
-I'm a research software engineer at **[Imperial College London](https://www.imperial.ac.uk/)**, specialising in high-performance computing. My PhD at the University of Southampton focused on **generative modelling of transcriptomic data**.
+I'm a research software engineer at **[Imperial College London](https://www.imperial.ac.uk/)**, specialising in computational biology & high-performance computing. My PhD at the University of Southampton focused on **generative modelling of transcriptomic data**.
 
 I use Python and R to apply machine learning to single-cell biology. I enjoy turning research code into software that helps others reproduce and build on the results.
 
-## Featured projects
+## Featured repositories that I have worked on.
 
 | Project | Focus |
 | --- | --- |
@@ -14,5 +14,5 @@ I use Python and R to apply machine learning to single-cell biology. I enjoy tur
 | [c-est-moi](https://github.com/moi-taiga/c-est-moi) | The Astro site behind my [portfolio, blog and CV](https://moi-taiga.github.io/c-est-moi/) |
 
 ## Other repositories
-
-I pin my most polished projects. The rest include research in progress, teaching materials and side projects on everything from climate to coffee.
+The rest include research in progress, teaching materials and side projects on everything from climate to coffee.
+(the majority are not kept in a state that they're worth browsing!)
