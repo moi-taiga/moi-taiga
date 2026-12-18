@@ -1,37 +1,18 @@
 # Hi, I'm Moi 👋
 
-I'm a Research Software Engineer working in HPC at **Imperial College London**, and have recently finished a PhD at Southampton in **generative modelling of transcriptomic data**.
+I'm a research software engineer at **[Imperial College London](https://www.imperial.ac.uk/)**, specialising in high-performance computing. My PhD at the University of Southampton focused on **generative modelling of transcriptomic data**.
 
-I work with machine learning, single-cell biology, and research computing. I enjoy turning exploratory research into reproducible, usable software.
+I use Python and R to apply machine learning to single-cell biology. I enjoy turning research code into software that helps others reproduce and build on the results.
 
-## What I work with
-
-- **Python and R** for data analysis, machine learning, and scientific computing
-- **Generative models and representation learning** for omics data
-- **Reproducible research and software engineering** for collaborative science
-- **HPC workflows** for computationally intensive experiments
-
-## Featured work
+## Featured projects
 
 | Project | Focus |
 | --- | --- |
-| [PathPinpointR](https://github.com/UoSDDNB/PathPinpointR) | An R method for identifying a sample's position along a biological trajectory |
-| [GeneSwitches](https://github.com/SGDDNB/GeneSwitches) | Methods for ordering gene-expression and functional events in single-cell experiments |
-| [affinity-vae-omics](https://github.com/UoSDDNB/affinity-vae-omics) | Self-supervised disentanglement, clustering, and classification of multidimensional omics data |
-| [c-est-moi](https://github.com/moi-taiga/c-est-moi) | My portfolio, blog, projects, and CV, built with Astro and deployed through GitHub Actions |
+| [PathPinpointR](https://github.com/UoSDDNB/PathPinpointR) | Locating a sample along a biological trajectory in R |
+| [GeneSwitches](https://github.com/SGDDNB/GeneSwitches) | Tracing the order of changes in gene expression and cell function in single-cell experiments |
+| [affinity-vae-omics](https://github.com/UoSDDNB/affinity-vae-omics) | Using self-supervised learning to disentangle, cluster and classify omics data |
+| [c-est-moi](https://github.com/moi-taiga/c-est-moi) | The Astro site behind my [portfolio, blog and CV](https://moi-taiga.github.io/c-est-moi/) |
 
-## About the rest of my repositories
+## Other repositories
 
-The wider repository list is broad. It contains several kinds of work:
-
-- **Research experiments:** VAE and affinity-model studies, generative single-cell experiments, hyperparameter searches, and out-of-distribution analyses
-- **Applied analysis:** climate, coffee, and small machine-learning toy examples
-- **Research-software practice:** testing, packaging, release preparation, and thesis figures
-- **Teaching and collaboration:** course materials, community resources, and forks used for contributions or local exploration
-
-I pin the repositories that best represent the polished outcomes; the others are useful working records rather than finished products.
-
-## Find me elsewhere
-
-- [Portfolio and CV](https://moi-taiga.github.io/c-est-moi/)
-- [Imperial College London](https://www.imperial.ac.uk/)
+I pin my most polished projects. The rest include research in progress, teaching materials and side projects on everything from climate to coffee.
