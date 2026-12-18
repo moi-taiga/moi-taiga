@@ -1,8 +1,8 @@
 # Hi, I'm Moi 👋
 
-I'm a Research Software Engineer working in HPC at **Imperial College London**, alongside PhD research in **generative modelling of transcriptomic data**.
+I'm a Research Software Engineer working in HPC at **Imperial College London**, and have recently finished a PhD at Southampton in **generative modelling of transcriptomic data**.
 
-My work sits at the intersection of machine learning, single-cell biology, and research computing. I enjoy turning exploratory research into reproducible, usable software.
+I work with machine learning, single-cell biology, and research computing. I enjoy turning exploratory research into reproducible, usable software.
 
 ## What I work with
 
@@ -22,14 +22,14 @@ My work sits at the intersection of machine learning, single-cell biology, and r
 
 ## About the rest of my repositories
 
-The wider repository list is intentionally broad. It contains several kinds of work:
+The wider repository list is broad. It contains several kinds of work:
 
 - **Research experiments:** VAE and affinity-model studies, generative single-cell experiments, hyperparameter searches, and out-of-distribution analyses
-- **Applied analysis:** climate, coffee, and small machine-learning examples
+- **Applied analysis:** climate, coffee, and small machine-learning toy examples
 - **Research-software practice:** testing, packaging, release preparation, and thesis figures
 - **Teaching and collaboration:** course materials, community resources, and forks used for contributions or local exploration
 
-I pin the repositories that best represent the polished outcomes; many of the others are useful working records rather than finished products.
+I pin the repositories that best represent the polished outcomes; the others are useful working records rather than finished products.
 
 ## Find me elsewhere
 
